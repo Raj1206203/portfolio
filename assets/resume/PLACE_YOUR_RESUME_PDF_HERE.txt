@@ -1,0 +1,2 @@
+Rename your actual resume PDF to "Raj_D_Patel_Resume.pdf" and place it in this folder.
+The link in the portfolio website points to: assets/resume/Raj_D_Patel_Resume.pdf
